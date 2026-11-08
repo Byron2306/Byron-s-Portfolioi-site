@@ -1811,6 +1811,13 @@ html, body {
   box-shadow: none;
 }
 
+/* Queen Victoria RTS: prevent invisible project card */
+.game-grid .system-card[data-project-id="queen-victoria-royal-tactical"] {
+    opacity: 1 !important;
+    transform: none !important;
+    visibility: visible !important;
+}
+
 @media (max-width: 1100px) {
   .identity-profile-toolkit {
     grid-template-columns: 1fr !important;
