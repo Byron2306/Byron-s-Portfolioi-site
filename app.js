@@ -710,6 +710,60 @@ const projects = [
     symbol: "⚒"
   },
   {
+    id: "citesaga",
+    tier: "game",
+    title: "CiteSaga",
+    subtitle: "Educational card RPG",
+    kicker: "Citation literacy through strategic play",
+    status: "Educational game",
+    categoryLabel: "Serious game",
+    summary: "A game-based approach to academic integrity where citation practice becomes a system of moves, consequences and repair.",
+    problem: "Referencing instruction often feels punitive and procedural rather than strategic, meaningful and memorable.",
+    contribution: "CiteSaga turns citation decisions into character, environment and card interactions that make integrity playable.",
+    tags: ["Citation", "Integrity", "Cards", "Learning"],
+    images: ["citesaga-cover.webp", "citesaga-1.webp", "citesaga-2.webp"],
+    siteUrl: "https://byron2306.github.io/Citesaga/",
+    githubUrl: "https://github.com/Byron2306/Citesaga",
+    palette: ["#a978ff", "#67f7d4"],
+    symbol: "✦"
+  },
+  {
+    id: "prosper",
+    tier: "game",
+    title: "Prosper",
+    subtitle: "Sustainable-development serious play",
+    kicker: "Collaborative SDG problem-solving game",
+    status: "Research game",
+    categoryLabel: "Serious game",
+    summary: "A digital serious game for sustainability dialogue, collaborative decision-making and self-directed learning.",
+    problem: "Policy and sustainability topics can become abstract unless learners experience trade-offs as choices that shape a shared system.",
+    contribution: "Prosper creates playable dilemma spaces where teams negotiate risks, interventions and consequences around sustainable development challenges.",
+    tags: ["SDGs", "Collaboration", "DiBL", "Policy"],
+    images: ["prosper-cover.webp", "prosper-1.webp", "prosper-2.webp"],
+    siteUrl: "https://byron2306.github.io/Prosper/",
+    githubUrl: "https://github.com/Byron2306/Prosper",
+    palette: ["#67f7d4", "#b6ff66"],
+    symbol: "☘"
+  },
+  {
+    id: "dogs-of-war",
+    tier: "game",
+    title: "Dogs of War",
+    subtitle: "World War II faction strategy",
+    kicker: "Historically grounded trading-card game",
+    status: "Published digital serious game",
+    categoryLabel: "Educational game",
+    summary: "A digital adaptation of the historically themed serious trading-card game that translates World War II national roles, motivations and strategic behaviours into emergent faction mechanics.",
+    problem: "History games often reduce complex national motivations to generic combat bonuses, making the lesson decorative rather than systemic.",
+    contribution: "Dogs of War encodes six faction philosophies, a three-lane battlefield and a combat triangle into the rules themselves.",
+    tags: ["World War II", "Cards", "Faction systems", "History"],
+    images: ["dogs-of-war-cover.webp", "dogs-of-war-cards.webp", "dogs-of-war-hex.webp"],
+    siteUrl: "https://byron2306.github.io/Dogs-of-War/",
+    githubUrl: "https://github.com/Byron2306/Dogs-of-War",
+    palette: ["#ffc85c", "#ff6f86"],
+    symbol: "⚑"
+  },
+  {
     "id": "ghost-circuit",
     "tier": "game",
     "playable": true,
@@ -875,6 +929,7 @@ const projects = [
       "Survival"
     ],
     "images": [
+      "surround-me-1.webp",
       "games/surround1.webp",
       "games/surround2.webp"
     ],
@@ -904,6 +959,7 @@ const projects = [
       "Recruitment"
     ],
     "images": [
+      "games/queen-victoria-title.jpg",
       "games/victoria1.webp",
       "games/victoria2.webp"
     ],
@@ -914,60 +970,6 @@ const projects = [
       "#bb83ff"
     ],
     "symbol": "♛"
-  },
-  {
-    id: "citesaga",
-    tier: "game",
-    title: "CiteSaga",
-    subtitle: "Educational card RPG",
-    kicker: "Citation literacy through strategic play",
-    status: "Educational game",
-    categoryLabel: "Serious game",
-    summary: "A game-based approach to academic integrity where citation practice becomes a system of moves, consequences and repair.",
-    problem: "Referencing instruction often feels punitive and procedural rather than strategic, meaningful and memorable.",
-    contribution: "CiteSaga turns citation decisions into character, environment and card interactions that make integrity playable.",
-    tags: ["Citation", "Integrity", "Cards", "Learning"],
-    images: ["citesaga-cover.webp", "citesaga-1.webp", "citesaga-2.webp"],
-    siteUrl: "https://byron2306.github.io/Citesaga/",
-    githubUrl: "https://github.com/Byron2306/Citesaga",
-    palette: ["#a978ff", "#67f7d4"],
-    symbol: "✦"
-  },
-  {
-    id: "prosper",
-    tier: "game",
-    title: "Prosper",
-    subtitle: "Sustainable-development serious play",
-    kicker: "Collaborative SDG problem-solving game",
-    status: "Research game",
-    categoryLabel: "Serious game",
-    summary: "A digital serious game for sustainability dialogue, collaborative decision-making and self-directed learning.",
-    problem: "Policy and sustainability topics can become abstract unless learners experience trade-offs as choices that shape a shared system.",
-    contribution: "Prosper creates playable dilemma spaces where teams negotiate risks, interventions and consequences around sustainable development challenges.",
-    tags: ["SDGs", "Collaboration", "DiBL", "Policy"],
-    images: ["prosper-cover.webp", "prosper-1.webp", "prosper-2.webp"],
-    siteUrl: "https://byron2306.github.io/Prosper/",
-    githubUrl: "https://github.com/Byron2306/Prosper",
-    palette: ["#67f7d4", "#b6ff66"],
-    symbol: "☘"
-  },
-  {
-    id: "dogs-of-war",
-    tier: "game",
-    title: "Dogs of War",
-    subtitle: "World War II faction strategy",
-    kicker: "Historically grounded trading-card game",
-    status: "Published digital serious game",
-    categoryLabel: "Educational game",
-    summary: "A digital adaptation of the historically themed serious trading-card game that translates World War II national roles, motivations and strategic behaviours into emergent faction mechanics.",
-    problem: "History games often reduce complex national motivations to generic combat bonuses, making the lesson decorative rather than systemic.",
-    contribution: "Dogs of War encodes six faction philosophies, a three-lane battlefield and a combat triangle into the rules themselves.",
-    tags: ["World War II", "Cards", "Faction systems", "History"],
-    images: ["dogs-of-war-cover.webp", "dogs-of-war-cards.webp", "dogs-of-war-hex.webp"],
-    siteUrl: "https://byron2306.github.io/Dogs-of-War/",
-    githubUrl: "https://github.com/Byron2306/Dogs-of-War",
-    palette: ["#ffc85c", "#ff6f86"],
-    symbol: "⚑"
   },
   {
     id: "metal-survivors",
