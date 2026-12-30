@@ -842,7 +842,8 @@ const projects = [
     ],
     "images": [
       "games/monkey1.webp",
-      "games/monkey3.webp"
+      "games/monkey3.webp",
+      "games/monkey-bamboo-hollow.webp"
     ],
     "siteUrl": "https://byron2306.github.io/Monkey-King/",
     "githubUrl": "https://github.com/Byron2306/Monkey-King",
