@@ -710,6 +710,212 @@ const projects = [
     symbol: "⚒"
   },
   {
+    "id": "ghost-circuit",
+    "tier": "game",
+    "playable": true,
+    "title": "Ghost Circuit",
+    "subtitle": "Six chapters across the Selene Expanse",
+    "kicker": "Six chapters across the Selene Expanse",
+    "status": "Sci-fi RPG",
+    "categoryLabel": "Sci-fi RPG",
+    "summary": "A distress call from Pier Nine sends Vex and Bit across the Selene Expanse. Board the Peregrine to recruit Atlas and Kesh, then decide who takes the lead in battle.",
+    "problem": "Enemies show who they’re targeting. Spend energy on a strike now, or use Breach to interrupt an attack before it lands.",
+    "contribution": "Build up a teamwork move with a crewmate, then head back to the ship. Even a quiet game of chess can get Bit and Atlas arguing.",
+    "tags": [
+      "Turn-based combat",
+      "Party tactics",
+      "Pixel art"
+    ],
+    "images": [
+      "games/ghost1.webp",
+      "games/ghost2.webp",
+      "games/ghost3.webp"
+    ],
+    "siteUrl": "https://byron2306.github.io/Ghost-Circuit/",
+    "githubUrl": "https://github.com/Byron2306/Ghost-Circuit",
+    "palette": [
+      "#68f5ea",
+      "#ff52ae"
+    ],
+    "symbol": "✦"
+  },
+  {
+    "id": "polly-grunge-rocker",
+    "tier": "game",
+    "playable": true,
+    "title": "Polly Grunge Rocker",
+    "subtitle": "Back-alley brawls and band rehearsals",
+    "kicker": "Back-alley brawls and band rehearsals",
+    "status": "Beat ’em up",
+    "categoryLabel": "Beat ’em up",
+    "summary": "Polly and Jax have a gig to get to. Fight through the Rat Hole with a guitar in hand and a drummer who can stun the opposition.",
+    "problem": "Switch between quick hits and heavy swings. Call in a drum strike when you need enough room to wind up the next blow.",
+    "contribution": "In the Garage, rehearse four-beat patterns to learn new moves. Swap guitars to trade reach for speed and listen to the band mix before heading into Glam City.",
+    "tags": [
+      "Brawler",
+      "Rhythm",
+      "Band upgrades"
+    ],
+    "images": [
+      "games/polly1.webp",
+      "games/polly2.webp",
+      "games/polly3.webp"
+    ],
+    "siteUrl": "https://byron2306.github.io/polly-grunge-rocker/",
+    "githubUrl": "https://github.com/Byron2306/polly-grunge-rocker",
+    "palette": [
+      "#ff739b",
+      "#ffce66"
+    ],
+    "symbol": "♫"
+  },
+  {
+    "id": "monkey-king",
+    "tier": "game",
+    "playable": true,
+    "title": "Monkey King",
+    "subtitle": "The Jade Sky",
+    "kicker": "The Jade Sky",
+    "status": "Action adventure",
+    "categoryLabel": "Action adventure",
+    "summary": "Take Sun Wukong from Flower-Fruit Mountain to Peach Lantern Village in a top-down adventure inspired by Journey to the West.",
+    "problem": "Chain staff strikes, time a guard to parry and leap into an aerial attack. When a cracked rock blocks the path, try a Golden Tiger pounce.",
+    "contribution": "Talk to villagers, follow side quests and look for scrolls. Each new form gives you another way to fight or explore.",
+    "tags": [
+      "Chinese mythology",
+      "Transformations",
+      "Staff combat"
+    ],
+    "images": [
+      "games/monkey1.webp",
+      "games/monkey3.webp"
+    ],
+    "siteUrl": "https://byron2306.github.io/Monkey-King/",
+    "githubUrl": "https://github.com/Byron2306/Monkey-King",
+    "palette": [
+      "#efca7b",
+      "#7dd69c"
+    ],
+    "symbol": "☀"
+  },
+  {
+    "id": "drenched",
+    "tier": "game",
+    "playable": true,
+    "title": "Drenched",
+    "subtitle": "Roxy versus the hecklers",
+    "kicker": "Roxy versus the hecklers",
+    "status": "Retro FPS",
+    "categoryLabel": "Retro FPS",
+    "summary": "Six hecklers have taken over the Dive. Roxy has a water blaster, a limited tank and very little patience.",
+    "problem": "Sweep the bar with a wide spray or focus the stream on a single target. Pick your moment to duck behind cover and refill.",
+    "contribution": "Search for keycards, hidden rooms and heavier water weapons on the way backstage. Roxy has a fresh comeback for every stop.",
+    "tags": [
+      "Raycasting",
+      "Water combat",
+      "Secrets"
+    ],
+    "images": [
+      "games/drenched1.webp",
+      "games/drenched2.webp"
+    ],
+    "siteUrl": "https://byron2306.github.io/Drenched/",
+    "githubUrl": "https://github.com/Byron2306/Drenched",
+    "palette": [
+      "#58e7ff",
+      "#ff9b46"
+    ],
+    "symbol": "▧"
+  },
+  {
+    "id": "alice-valkyrie-star",
+    "tier": "game",
+    "playable": true,
+    "title": "Alice: Valkyrie Star",
+    "subtitle": "The Shattered Crown",
+    "kicker": "The Shattered Crown",
+    "status": "Platformer",
+    "categoryLabel": "Platformer",
+    "summary": "Follow Alice from a sunlit fjord into torchlit halls on a hunt for the pieces of a shattered crown. Four stages lie along the route.",
+    "problem": "Climb chains, time jumps between ledges and use a sword to clear a landing. Watch for gems that mark a route above the main path.",
+    "contribution": "Use the overworld map to revisit stages and search for missed crystals. The detours take Alice into places a straight run to the exit would skip.",
+    "tags": [
+      "Norse fantasy",
+      "Pixel art",
+      "Exploration"
+    ],
+    "images": [
+      "games/alice1.webp",
+      "games/alice2.webp",
+      "games/alice3.webp"
+    ],
+    "siteUrl": "https://byron2306.github.io/Alice-Valkyrie/",
+    "githubUrl": "https://github.com/Byron2306/Alice-Valkyrie",
+    "palette": [
+      "#ffd678",
+      "#72dfff"
+    ],
+    "symbol": "⚔"
+  },
+  {
+    "id": "surround-me",
+    "tier": "game",
+    "playable": true,
+    "title": "Surround Me",
+    "subtitle": "A slow walk through an abandoned town",
+    "kicker": "A slow walk through an abandoned town",
+    "status": "Psychological horror",
+    "categoryLabel": "Psychological horror",
+    "summary": "The clinic is a short walk from the Holdfast. Along the way, empty streets and signs of interrupted routines turn a simple errand into an investigation.",
+    "problem": "Follow the journal through the suburbs and Civic Square. Decide when to investigate, when to keep walking and when to spend scarce ammunition.",
+    "contribution": "The Greyline system tracks how you play. Awareness, agency and burden sit alongside health and stamina as the town and its inhabitants respond to your choices.",
+    "tags": [
+      "Isometric RPG",
+      "Greyline",
+      "Survival"
+    ],
+    "images": [
+      "games/surround1.webp",
+      "games/surround2.webp"
+    ],
+    "siteUrl": "https://byron2306.github.io/Surround-Me/",
+    "githubUrl": "https://github.com/Byron2306/Surround-Me",
+    "palette": [
+      "#d2b89a",
+      "#d85359"
+    ],
+    "symbol": "◇"
+  },
+  {
+    "id": "queen-victoria-royal-tactical",
+    "tier": "game",
+    "playable": true,
+    "title": "Queen Victoria: Royal Tactical",
+    "subtitle": "A battle of crowns and beacons",
+    "kicker": "A battle of crowns and beacons",
+    "status": "Tactical strategy",
+    "categoryLabel": "Tactical strategy",
+    "summary": "Command Victoria against the Shadow King on a palace chessboard. Each square can become territory to defend, a site for a fortification or a route to a beacon.",
+    "problem": "Queue orders for your pieces, check their paths and commit the round. Sending a rook to a distant beacon can leave the queen exposed.",
+    "contribution": "Raise banners, annex squares and spend Crown on recruits. A bastion can hold a flank while a barracks supports the next advance.",
+    "tags": [
+      "Chess tactics",
+      "Territory",
+      "Recruitment"
+    ],
+    "images": [
+      "games/victoria1.webp",
+      "games/victoria2.webp"
+    ],
+    "siteUrl": "https://byron2306.github.io/Queen-Victoria-RTS/",
+    "githubUrl": "https://github.com/Byron2306/Queen-Victoria-RTS",
+    "palette": [
+      "#ffcd75",
+      "#bb83ff"
+    ],
+    "symbol": "♛"
+  },
+  {
     id: "citesaga",
     tier: "game",
     title: "CiteSaga",
@@ -764,42 +970,6 @@ const projects = [
     symbol: "⚑"
   },
   {
-    id: "drenched",
-    tier: "game",
-    title: "Drenched",
-    subtitle: "Retro raycasting chaos",
-    kicker: "Browser-based retro raycaster",
-    status: "Playable web prototype",
-    categoryLabel: "Game systems",
-    summary: "A compact first-person browser prototype built around custom raycasting, keyboard movement and textured environments.",
-    problem: "Modern web games often depend on large engines even when the design question is fundamentally about rendering, movement and spatial feel.",
-    contribution: "Drenched demonstrates a lean canvas renderer, direct controls and hand-mapped textures without a heavyweight engine.",
-    tags: ["Raycasting", "Browser game", "Canvas", "Retro"],
-    images: ["drenched-cover.webp", "drenched-1.webp"],
-    siteUrl: "https://byron2306.github.io/Drenched/",
-    githubUrl: "https://github.com/Byron2306/Drenched",
-    palette: ["#58e7ff", "#ff6f86"],
-    symbol: "▧"
-  },
-  {
-    id: "alice-valkyrie-star",
-    tier: "game",
-    title: "Alice: Valkyrie Star",
-    subtitle: "Mythic platform combat",
-    kicker: "A mythic 2D platformer with luminous adventure energy",
-    status: "Live web build",
-    categoryLabel: "Game systems",
-    summary: "A mythic action-platformer world of valkyrie imagery, star-bright traversal and character-forward adventure.",
-    problem: "Small game prototypes often fail to establish identity before mechanics, leaving them technically playable but visually forgettable.",
-    contribution: "Alice gives the project a strong mythic brand language, title-screen identity and playable platformer direction.",
-    tags: ["Platformer", "Mythic", "Pixel systems", "Adventure", "Live build"],
-    images: ["alice-valkyrie-star-cover.webp", "alice-valkyrie-star-1.webp", "alice-valkyrie-star-2.webp"],
-    siteUrl: "https://byron2306.github.io/Alice-Valkyrie/",
-    githubUrl: "https://github.com/Byron2306/Alice-Valkyrie",
-    palette: ["#ffc85c", "#58e7ff"],
-    symbol: "★"
-  },
-  {
     id: "metal-survivors",
     tier: "game",
     title: "Metal Survivors",
@@ -817,24 +987,6 @@ const projects = [
     palette: ["#ff6f86", "#ffc85c"],
     symbol: "☠"
   },
-  {
-    id: "surround-me",
-    tier: "game",
-    title: "Surround Me",
-    subtitle: "Greyline psychological ARPG",
-    kicker: "A psychological isometric ARPG and survival-horror system",
-    status: "Live web build",
-    categoryLabel: "Psychological game systems",
-    summary: "A modern isometric action RPG and survival-horror project in which player behaviour reshapes combat feel, perception, burden, enemy response and the world itself.",
-    problem: "Many horror games place their philosophy in story and atmosphere while leaving the mechanics conventional.",
-    contribution: "Surround Me makes psychology executable through the Greyline System, behavioural stats, adaptive enemies and world escalation.",
-    tags: ["Greyline", "ARPG", "Survival horror", "Behaviour", "Live build"],
-    images: ["surround-me-1.webp", "surround-me-2.webp", "surround-me-3.webp"],
-    siteUrl: "https://byron2306.github.io/Surround-Me/",
-    githubUrl: "https://github.com/Byron2306/Surround-Me",
-    palette: ["#a978ff", "#58e7ff"],
-    symbol: "◇"
-  }
 ];
 
 const proofCards = [
@@ -3697,7 +3849,7 @@ function createProjectCard(project) {
         <span class="system-status-pill">${project.status}</span>
         <strong>${project.title}</strong>
         <small>${project.subtitle}</small>
-        <span class="view-link">View system →</span>
+        <span class="view-link">${project.tier === "game" ? "View game" : "View system"} →</span>
       </span>
     </button>
   `;
@@ -3761,6 +3913,12 @@ function renderProofs() {
 
 function openProject(project) {
   activeProject = project;
+  const isGame = project.tier === "game";
+  const gameDetails = isGame && project.playable;
+  dialog.classList.toggle("game-detail", isGame);
+  dialog.querySelector("#dialog-problem").previousElementSibling.textContent = gameDetails ? "How to play" : "Problem";
+  dialog.querySelector("#dialog-contribution").previousElementSibling.textContent = gameDetails ? "Beyond the basics" : "Contribution";
+  dialog.querySelector("#dialog-live-site").textContent = gameDetails ? "Play game ↗" : "Visit live project ↗";
   activeImageIndex = 0;
   document.querySelector("#dialog-category").textContent = project.categoryLabel;
   document.querySelector("#dialog-title").textContent = project.title;
