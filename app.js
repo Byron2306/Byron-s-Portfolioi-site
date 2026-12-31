@@ -764,6 +764,37 @@ const projects = [
     symbol: "⚑"
   },
   {
+    "id": "the-spoken-wilds",
+    "tier": "game",
+    "playable": true,
+    "title": "The Spoken Wilds",
+    "subtitle": "Ascensio Deorum",
+    "kicker": "Mythological arcade combat",
+    "status": "Arcade fighter",
+    "categoryLabel": "Arcade fighter",
+    "summary": "Choose from 36 mythological champions and battle across nine arenas in an arcade fighter inspired by legends from around the world.",
+    "problem": "Chain strikes, guard, dodge and throw while managing power for signature techniques, awakenings and mythic attacks.",
+    "contribution": "Follow individual champion campaigns, challenge multi-phase bosses and unlock legendary costumes through wins. Train, play against the CPU or fight a friend locally.",
+    "tags": [
+      "Mythology",
+      "Arcade combat",
+      "Champion campaigns"
+    ],
+    "images": [
+      "games/spoken-wilds-title.webp",
+      "games/spoken-wilds-indra.webp",
+      "games/spoken-wilds-odin.webp",
+      "games/spoken-wilds-ra.webp"
+    ],
+    "siteUrl": "https://byron2306.github.io/The-Spoken-Wilds/",
+    "githubUrl": "https://github.com/Byron2306/The-Spoken-Wilds",
+    "palette": [
+      "#efc574",
+      "#5ba9e8"
+    ],
+    "symbol": "⚔"
+  },
+  {
     "id": "ghost-circuit",
     "tier": "game",
     "playable": true,
