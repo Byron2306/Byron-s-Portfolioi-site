@@ -812,6 +812,7 @@ const projects = [
       "Pixel art"
     ],
     "images": [
+      "games/ghost-circuit-title.webp",
       "games/ghost1.webp",
       "games/ghost2.webp",
       "games/ghost3.webp"
@@ -902,6 +903,7 @@ const projects = [
       "Secrets"
     ],
     "images": [
+      "games/drenched-title.webp",
       "games/drenched1.webp",
       "games/drenched2.webp"
     ],
@@ -931,6 +933,7 @@ const projects = [
       "Exploration"
     ],
     "images": [
+      "games/alice-title.webp",
       "games/alice1.webp",
       "games/alice2.webp",
       "games/alice3.webp"
